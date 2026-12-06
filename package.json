@@ -1,1 +1,1 @@
-{"description":"Drop It Like It's Prod — make.fun entry: one line, the excuse an AI agent gives after dropping the production database.","license":"MIT","main":"main.ts","name":"drop-it-like-its-prod","type":"module","version":"1.0.0"}
+{"name":"drop-it-like-its-prod","private":true,"type":"module","version":"1.0.0"}
